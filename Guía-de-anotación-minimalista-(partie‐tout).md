@@ -7,12 +7,12 @@ Antes de empezar, lea atentamente esta guía de anotación. Es posible practicar
 1. Lea de una en una las frases de la columna «CM»,
 2. Lea el contexto en la columna «Contexte» para hacerse una idea del entorno sintáctico del «CM»,
 3. Relea el «CM» e identifique la parte y el todo (si procede),
-4. Vaya a la columna «relación_presente», seleccione la flecha y marque la anotación correspondiente a la relación en el CM,
-5. Vaya a la columna «subrelación_presente», seleccione la flecha y marque la anotación correspondiente a la subrelación en el CM,
+4. Vaya a la columna «relation_presente», seleccione la flecha y marque la anotación correspondiente a la relación en el CM,
+5. Vaya a la columna «sousrelation_presente», seleccione la flecha y marque la anotación correspondiente a la subrelación en el CM,
 
 ![DibujoAnnotation](https://github.com/musasinsabor/MarRelEs/assets/31738651/9b944e46-50e1-4a12-abd4-1f3c5ab936cb)
 
-**Figura 1: Ilustración del proceso de anotación CM
+**Figura 1**: Ilustración del proceso de anotación CM
 
 **Nota:** Al final de cada sesión de anotación, guarde todos los cambios realizados en el documento. Vaya a _Archivo_ > _Guardar_. 
 
@@ -44,7 +44,7 @@ La anotación de subrelación se utiliza para indicar si la frase corresponde a 
 | incertaine | Asigne la etiqueta «INCERTAINE» a todos los casos en los que no disponga de medios para realizar una anotación precisa o en los que la interpretación sea más delicada, debido a la falta de pistas lingüísticas o al desconocimiento en la materia | _las células_ **_dispuestas en_** _masas mucilaginosas de forma arborescente_ (CTIULA, medicina). | 
 | autre | Asigne la etiqueta «autre» si la frase no corresponde a la subrelación esperada (la que encontrará en la columna «sousrelation»), pero se ha identificado una relación parte-todo. En este caso, especifique esta relación en la última columna «autre_sousrelation». | 
 | oui | Asigne la etiqueta «oui» si la frase corresponde a la subrelación esperada y es la única posible. | **_división de_** _una hoja_ **_en_** _subhojas_ (CTIULA, informática) |
-| oui+ | Seleccione «oui+» si la frase corresponde a la subrelación esperada, pero también es posible interpretar otras subrelaciones de la lista. En este caso, especifique esta relación en la última columna, «autre_sousrelation». | [Expression des parties locatives ou temporelles & décomposition d’objets] _los FS_ **_contienen_** _componentes bioactivos (polifenoles , fitoesteroles)_  (CTIULA, medecine) |
+| oui+ | Seleccione «oui+» si la frase corresponde a la subrelación esperada, pero también es posible interpretar otras subrelaciones de la lista. En este caso, especifique esta relación en la última columna, «autre_sousrelation». | [Expresión de partes locativas o temporales & descomposición de objetos] _los FS_ **_contienen_** _componentes bioactivos (polifenoles , fitoesteroles)_  (CTIULA, medecine) |
 
 ## Lista de sub-relaciones parte-todo
 
