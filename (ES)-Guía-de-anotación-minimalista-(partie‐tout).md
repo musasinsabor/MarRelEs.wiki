@@ -16,6 +16,21 @@ Antes de empezar, lea atentamente esta guía de anotación. Es posible practicar
 
 **Nota:** Al final de cada sesión de anotación, guarde todos los cambios realizados en el documento. Vaya a _Archivo_ > _Guardar_. 
 
+## Relación parte-todo
+
+Las relaciones parte-todo, también conocidas como relaciones partitivas o meronimia, desempeñan un papel fundamental en la comprensión de los vínculos entre los conceptos y sus elementos constitutivos. Estas relaciones permiten expresar explícitamente los vínculos entre las partes y el todo al que pertenecen. Por ejemplo, en la relación «mano:dedo», la «mano» representa el todo (holónimo) y el «dedo» representa la parte (merónimo).
+
+En el campo de la psicolingüística, Winston y Chaffin (1987) propusieron una taxonomía basada en tres propiedades: funcionalidad, homogeneidad y separabilidad.
+
+* Componente - objeto: la parte tiene una función en relación con el todo, como «asa - taza».
+* Miembro - colección: todas las partes son homogéneas, como «árbol - bosque».
+* Porción - masa: la parte y el todo son separables, como «rebanada - tarta».
+* Materia - objeto: la parte y el todo son heterogéneos, como «acero - bicicleta».
+* Característica - actividad: la parte tiene una función en relación con la actividad, como «pago - tienda».
+* Zona - lugar: la parte y el todo son separables, como «oasis - desierto».
+
+Estas clasificaciones proporcionan un marco útil para comprender las distintas formas en que las partes se relacionan con sus respectivos todo o totalidades en el lenguaje y el pensamiento humanos.
+
 ## Descripción de la tarea de anotación de relaciones parte-todo
 
 Las relaciones parte-todo se utilizan para expresar una relación entre dos términos, en la que un término representa una parte o elemento de la entidad designada por el otro término (el todo). La anotación de la relación indica la presencia, ausencia o incertidumbre por parte del anotador. Se espera una única anotación para cada frase.
