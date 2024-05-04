@@ -1,4 +1,4 @@
-# Guía de anotación minimalista (CM parte-tout)
+# Guía de anotación minimalista (CM parte-todo)
 
 ## Instrucciones
 
