@@ -1,47 +1,5 @@
 # **Guide d’annotation** 
 
-
-Index 
-
-[**Présentation**](#_u1gbkcmo01xz)
-
-[**Instructions**](#_nuvh4hdq0dtc)
-
-[**Types de sous-relations de partie-tout**](#_qkdkkn6cz76d)
-
-1. [Parties de genre identique](#_5nd4d1rk41uk)
-2. [Parties de genre différent](#_1vilcebt4r9)
-3. [Liaison entre les parties](#_f435j293qsmy)
-4. [Parties organisées](#_gh5x3yeucbdo)
-5. [Parties non organisées](#_jdnhxn9ox5ge)
-6. [Décomposition d’objets](#_xq1s1ezadalu)
-7. [Types de parties](#_ji7cfn9un0wx)
-8. [Expression des parties locatives ou temporelles](#_o41uu8du8mq)
-
-[**Description de la tâche d’annotation de la relation de partie-tout**](#_r3p9r4fwacen)
-
-[**Étiquettes pour l’annotation de la relation partie-tout**](#_r9v7ntpte1r8)
-
-* [OUI](#_hy7b2l4ogfi8)
-* [NON](#_ske4tv6mmfm0)
-* [INCERTAINE](#_i538119q1cvj)
-
-[**Description de la tâche d’annotation des sous-relations**](#_44sinio)
-
-[**Étiquettes pour l’annotation des sous-relations de partie-tout**](#_c09ujc7xivxe)
-
-* [NE S'APPLIQUE PAS (NA)](#_6od2m2a28xva)
-* [OUI](#_j787gf7w3ryo)
-* [OUI +](#_t30m9awxqp1)
-* [AUTRE](#_n4q18geh64yn)
-* [INCERTAINE](#_qxqq9zsr4xup)
-
-[**À prendre en considération dans le processus**](#_vexxq3h2x9ez)
-
-[Annexe : Mémento des sous-relations de partie-tout](#_l0xs51qkfez9)
-
-***
-
 ## Présentation
 
 Ce guide a été élaboré dans le cadre d'un mémoire de recherche de la deuxième année du master intitulé « Constitution d’une liste de marqueurs de relation de méronymie et de cause en espagnol » . Ce projet a pour objectif de constituer une base de marqueurs de relation spécifiques à la langue espagnole pour les relations de partie-tout et de la cause-effet. Cette constitution s’est faite sur la base de la ressource MarRel qui a répertorié des marqueurs en français et les sous-relations.
