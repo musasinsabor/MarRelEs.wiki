@@ -1,14 +1,30 @@
 # Guide d'annotation minimaliste (CM partie-tout)
 
+## Présentation 
+
+
+Chaque ligne comprend les colonnes suivantes :
+
+* __relation__ : la relation attendue dans le CM,
+* __sous-relation__ : la sous-relation attendue dans le CM,
+* __domaine__ : le domaine du CM,
+* __contexte__ : le contexte auquel appartient la phrase (environ 12 mots de chaque côté du CM),
+* __CM__ : le candidat-marqueur à annoter,
+* __relation_présente__ : colonne destinée à annoter la présence ou absence de la relation du CM,
+* __sous-relation_présente__ : colonne destinée à annoter la présence ou absence de la la sous-relation du CM,
+* __autre_sousrelation__ : dans les cas où une autre sous-relation différente de celle indiquée dans la colonne « sous-relation_présente » est identifiée, cette colonne contiendra l'annotation de cette autre sous-relation.
+* __commentaire__ : colonne permettant d'ajouter un commentaire relatif à l'annotation effectuée.
+
+
 ## Instructions
 
-Avant de commencer, il faut lire attentivement le présent guide d'annotation. Il est possible de s'entraîner avec l’annotation des cinq phrases disponibles pour son téléchargement sur ce lien. Postérieurement, ouvrir le document avec les données dans un logiciel permettant la lecture et l’édition de fichiers au format .xls (Microsoft Excel, Calc Office…).
+Avant de commencer, il faut lire attentivement le présent guide d'annotation. Il est possible de s'entraîner avec l’annotation des cinq phrases disponibles sur [ce lien](https://docs.google.com/spreadsheets/d/1GjkGaYffswxRk2XHVkd3f8zuqw7WVfoHPrr5YUHEWjk/edit?usp=drive_link). Postérieurement, ouvrir le document avec les données dans un logiciel permettant la lecture et l’édition de fichiers au format .xls (Microsoft Excel, Calc Office…). Pour chaque annotation, les étapes à suivre sont les suivantes :
 
-1. lire une phrase à la fois que vous trouverez dans la colonne « CM »,
-2. lire le contexte dans la colonne « Contexte » pour avoir une idée de l’entourage syntactique du « CM »,
-3. relire le CM et identifier la partie et le tout (si c’est pertinent),
+1. lire la phrase qui se trouve dans la colonne « CM »,
+2. lire la colonne « Contexte » pour avoir une idée de son contexte proche,
+3. relire le CM et identifier la partie et le tout (si c’est pertinent). Il n'est pas nécessaire de faire aucune action supplémentaire à cette étape. Le simple fait d'identifier les éléments sera utile pour les étapes ultérieures,
 4. aller vers la colonne « relation_présente », sélectionner la flèche et cocher l’annotation correspondant à la relation dans le CM,
-5. aller vers la colonne « sousrelation_présente », sélectionner la flèche et cocher l’annotation correspondant à la sousrelation dans le CM,
+5. aller vers la colonne « sousrelation_présente », sélectionner la flèche et cocher l’annotation correspondant à la sous-relation dans le CM,
 
 ![DibujoAnnotation](https://github.com/musasinsabor/MarRelEs/assets/31738651/9b944e46-50e1-4a12-abd4-1f3c5ab936cb)
 
@@ -28,7 +44,7 @@ Les relations partie-tout permettent d’exprimer une relation entre deux termes
 | **Étiquette** | **Définition** | **Exemple** |
 | --- | --- | --- |
 | non | a) Dans les cas où le CM est présent en surface, mais il n’y a pas de lien conceptuel entre les éléments en relation; b) Dans les cas où le CM exprime une autre relation. | _Los biólogos estructurales se afanan en_ **_agrupar_** _las proteínas._ (CTIULA, médecine) ; **_la formación de_** _una célula Hfr por la integración al factor F en el cromosoma de E. coli ._ (CTIULA, general) |
-| incertaine | Donnez l'étiquette « INCERTAINE » à tous les cas où vous n'avez pas les moyens pour faire une annotation précise ou les cas où l’interprétation est plus délicate, à cause du manque d’indices linguistiques ou du manque de connaissances sur le domaine. | _El hapteno_ **_une_** _las moléculas de anticuerpo en forma de Y_ (CTIULA, médecine) |
+| incertaine | a) Dans les cas où vous n'avez pas les moyens pour faire une annotation précise; b) Dans les cas où l’interprétation est plus délicate, à cause du manque d’indices linguistiques ou du manque de connaissances sur le domaine. | _El hapteno_ **_une_** _las moléculas de anticuerpo en forma de Y_ (CTIULA, médecine) |
 | oui | Assignez l'étiquette « OUI » à une phrase dans laquelle il y a deux éléments en relation de partie-tout. | _Los rayos X_ **_son parte del_** _espectro de radiación electromagnética_ (CTIULA, médecine) |
 
 ## Description de la tâche d’annotation des sous-relations
