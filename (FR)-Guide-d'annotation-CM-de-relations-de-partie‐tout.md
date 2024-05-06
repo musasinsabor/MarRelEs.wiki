@@ -11,15 +11,27 @@ Ce guide décrit la tâche d'annotation qui consiste à annoter les candidats-ma
 
 Annoter le CM d'une phrase revient à identifier la présence ou l’absence des relations de partie-tout, ainsi comme de la sous-relation possible, à l’aide d’un continuum, une échelle de valeurs qui tient compte des nuances du langage spécialisé.
 
-Chaque ligne contient la relation, la sousrelation attendue, le domaine de la phrase, le contexte dont appartient la phrase (environ 12 mots à chaque côté de la phrase), une colonne pour annoter la relation et une autre colonne pour annoter la sousrelation.
+Chaque ligne comprend les colonnes suivantes :
+
+* __relation__ : la relation attendue dans le CM,
+* __sous-relation__ : la sous-relation attendue dans le CM,
+* __domaine__ : le domaine du CM,
+* __contexte__ : le contexte auquel appartient la phrase (environ 12 mots de chaque côté du CM),
+* __CM__ : le candidat-marqueur à annoter,
+* __relation_présente__ : colonne destinée à annoter la présence ou absence de la relation du CM,
+* __sous-relation_présente__ : colonne destinée à annoter la présence ou absence de la la sous-relation du CM,
+* __autre_sousrelation__ : dans les cas où une autre sous-relation différente de celle indiquée dans la colonne « sous-relation_présente » est identifiée, cette colonne contiendra l'annotation de cette autre sous-relation.
+* __commentaire__ : colonne permettant d'ajouter un commentaire relatif à l'annotation effectuée.
+
+
 
 ## Instructions
 
-Avant de commencer, il faut lire attentivement le présent guide d'annotation. Il est possible de s'entraîner avec l’annotation des cinq phrases disponibles pour son téléchargement sur ce lien. Postérieurement, ouvrir le document avec les données dans un logiciel permettant la lecture et l’édition de fichiers au format .xls (Microsoft Excel, Calc Office…).
+Avant de commencer, il faut lire attentivement le présent guide d'annotation. Il est possible de s'entraîner avec l’annotation des cinq phrases disponibles sur [ce lien](https://docs.google.com/spreadsheets/d/1GjkGaYffswxRk2XHVkd3f8zuqw7WVfoHPrr5YUHEWjk/edit?usp=drive_link). Postérieurement, ouvrir le document avec les données dans un logiciel permettant la lecture et l’édition de fichiers au format .xls (Microsoft Excel, Calc Office…). Pour chaque annotation, les étapes à suivre sont les suivantes :
 
-1. lire une phrase à la fois que vous trouverez dans la colonne « CM »,
-2. lire le contexte dans la colonne « Contexte » pour avoir une idée de l’entourage syntactique du « CM »,
-3. relire le CM et identifier la partie et le tout (si c’est pertinent),
+1. lire la phrase qui se trouve dans la colonne « CM »,
+2. lire la colonne « Contexte » pour avoir une idée de son contexte proche,
+3. relire le CM et identifier la partie et le tout (si c’est pertinent). Il n'est pas nécessaire de faire aucune action supplémentaire à cette étape. Le simple fait d'identifier les éléments sera utile pour les étapes ultérieures,
 4. aller vers la colonne « relation_présente », sélectionner la flèche et cocher l’annotation correspondant à la relation dans le CM,
 5. aller vers la colonne « sousrelation_présente », sélectionner la flèche et cocher l’annotation correspondant à la sousrelation dans le CM,
 
