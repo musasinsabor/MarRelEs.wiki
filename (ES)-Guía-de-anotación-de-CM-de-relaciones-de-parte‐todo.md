@@ -9,11 +9,23 @@ Esta guía describe la tarea de anotación que consiste en anotar candidatos a m
 - **_español_** _: La espalda_ **_forma parte de_** _la superficie dorsal_
 - **francés** _: Le dos_ **_fait partie de_** _la surface dorsale_
 
+Cada fila incluye las siguientes columnas:
+
+* __relation__ [relación]: la relación esperada en el CM,
+* __sousrelation [subrelación]__: la subrelación esperada en el CM,
+* __domaine [área]__: el área de conocimiento del CM,
+* __contexte [contexto]__: el contexto al que pertenece la oración (alrededor de 12 palabras a cada lado del CM),
+* __CM__: el marcador candidato a anotar,
+* __relation_présente [relación presente]__: columna destinada a anotar la presencia o ausencia de la relación CM,
+* __sousrelation_présente [subrelación presente]__: columna destinada a anotar la presencia o ausencia de la sub-relación del CM,
+* __autre_sousrelation [otra subrelación]__: en los casos en que se identifique otra subrelación diferente a la indicada en la columna “sousrelation_présente”, esta columna contendrá la anotación de esa otra subrelación.
+* __commentaire [comentario]__: columna que permite añadir un comentario relativo a la anotación realizada.
+
 ## Instrucciones
 
 Antes de comenzar, debe leer atentamente esta guía de anotaciones. Es posible practicar con la anotación de las cinco CM disponibles para descargar en [este enlace](https://docs.google.com/spreadsheets/d/1GjkGaYffswxRk2XHVkd3f8zuqw7WVfoHPrr5YUHEWjk/edit?usp=drive_link) o directamente usando los datos que se le compatieron. Posteriormente, abra el documento con los datos en un software que permita la lectura y edición de archivos en formato .xls (Microsoft Excel, Calc Office, etc.).
 
-1. lea un CM a la vez que encuentrará en la columna « CM »,
+1. lea un CM que encuentrará en la columna « CM »,
 2. lea el contexto en la columna « Contexte » para tener una idea del entorno sintáctico del « CM »,
 3. relea el CM e identifique la parte y el todo (si corresponde),
 4. vaya a la columna « relation_présente », seleccione la flecha y añada la anotación correspondiente a la relación del CM,
