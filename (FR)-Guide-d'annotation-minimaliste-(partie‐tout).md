@@ -2,6 +2,12 @@
 
 ## Présentation 
 
+Ce guide décrit la tâche d'annotation qui consiste à annoter les candidats-marqueurs – CM – de partie-tout dans des phrases provenant du « Corpus Tècnic » (désormais, CT-IULA) de l'IULA. Un CM est une structure linguistique qui pourrait être utilisé pour faciliter l'identification des relations sémantiques entre des termes. Par exemple :
+
+- **_espagnol_** _: La espalda_ **_forma parte de_** _la superficie dorsal_
+- **_français_** _: Le dos_ **_fait partie de_** _la surface dorsale_
+
+Annoter le CM d'une phrase revient à identifier la présence ou l’absence des relations de partie-tout, ainsi comme de la sous-relation possible, à l’aide d’un continuum, une échelle de valeurs qui tient compte des nuances du langage spécialisé.
 
 Chaque ligne comprend les colonnes suivantes :
 
@@ -11,14 +17,14 @@ Chaque ligne comprend les colonnes suivantes :
 * __contexte__ : le contexte auquel appartient la phrase (environ 12 mots de chaque côté du CM),
 * __CM__ : le candidat-marqueur à annoter,
 * __relation_présente__ : colonne destinée à annoter la présence ou absence de la relation du CM,
-* __sous-relation_présente__ : colonne destinée à annoter la présence ou absence de la la sous-relation du CM,
+* __sous-relation_présente__ : colonne destinée à annoter la présence ou absence de la sous-relation du CM,
 * __autre_sousrelation__ : dans les cas où une autre sous-relation différente de celle indiquée dans la colonne « sous-relation_présente » est identifiée, cette colonne contiendra l'annotation de cette autre sous-relation.
 * __commentaire__ : colonne permettant d'ajouter un commentaire relatif à l'annotation effectuée.
 
 
 ## Instructions
 
-Avant de commencer, il faut lire attentivement le présent guide d'annotation. Il est possible de s'entraîner avec l’annotation des cinq phrases disponibles sur [ce lien](https://docs.google.com/spreadsheets/d/1GjkGaYffswxRk2XHVkd3f8zuqw7WVfoHPrr5YUHEWjk/edit?usp=drive_link). Postérieurement, ouvrir le document avec les données dans un logiciel permettant la lecture et l’édition de fichiers au format .xls (Microsoft Excel, Calc Office…). Pour chaque annotation, les étapes à suivre sont les suivantes :
+Avant de commencer, il faut lire attentivement le présent guide d'annotation (de préférence dans sa version [complète](https://github.com/musasinsabor/MarRelEs/wiki/(FR)-Guide-d'annotation-CM-de-relations-de-partie%E2%80%90tout)). Il est possible de s'entraîner avec l’annotation des cinq phrases disponibles sur [ce lien](https://docs.google.com/spreadsheets/d/1GjkGaYffswxRk2XHVkd3f8zuqw7WVfoHPrr5YUHEWjk/edit?usp=drive_link). Postérieurement, ouvrir le document avec les données dans un logiciel permettant la lecture et l’édition de fichiers au format .xls (Microsoft Excel, Calc Office…). Pour chaque annotation, les étapes à suivre sont les suivantes :
 
 1. lire la phrase qui se trouve dans la colonne « CM »,
 2. lire la colonne « Contexte » pour avoir une idée de son contexte proche,
