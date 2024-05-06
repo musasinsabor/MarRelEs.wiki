@@ -1,12 +1,31 @@
 # Guía de anotación minimalista (CM parte-todo)
 
+## Presentación
+
+Esta guía describe la tarea de anotación que consiste en anotar candidatos a marcadores parte-todo –CM- en frases del “Corpus Tècnic” de IULA (en adelante, CT-IULA). Un CM es una estructura lingüística que podría utilizarse para facilitar la identificación de relaciones semánticas entre términos. Por ejemplo :
+
+- **_español_** _: La espalda_ **_forma parte de_** _la superficie dorsal_
+- **francés** _: Le dos_ **_fait partie de_** _la surface dorsale_
+
+Cada fila incluye las siguientes columnas:
+
+* __relation__ [relación]: la relación esperada en el CM,
+* __sousrelation [subrelación]__: la subrelación esperada en el CM,
+* __domaine [área]__: el área de conocimiento del CM,
+* __contexte [contexto]__: el contexto al que pertenece la oración (alrededor de 12 palabras a cada lado del CM),
+* __CM__: el marcador candidato a anotar,
+* __relation_présente [relación presente]__: columna destinada a anotar la presencia o ausencia de la relación CM,
+* __sousrelation_présente [subrelación presente]__: columna destinada a anotar la presencia o ausencia de la sub-relación del CM,
+* __autre_sousrelation [otra subrelación]__: en los casos en que se identifique otra subrelación diferente a la indicada en la columna “sousrelation_présente”, esta columna contendrá la anotación de esa otra subrelación.
+* __commentaire [comentario]__: columna que permite añadir un comentario relativo a la anotación realizada.
+
 ## Instrucciones
 
-Antes de empezar, lea atentamente esta guía de anotación. Es posible practicar con la anotación de las cinco frases disponibles para su descarga en este enlace. Después, abra el documento con los datos en un programa que pueda leer y editar archivos .xls (Microsoft Excel, Calc Office, etc.).
+Antes de empezar, lea atentamente esta guía de anotación. Es posible practicar con la anotación de las cinco frases disponibles en [este enlace](https://docs.google.com/spreadsheets/d/1GjkGaYffswxRk2XHVkd3f8zuqw7WVfoHPrr5YUHEWjk/edit?usp=drive_link). Después, abra el documento con los datos en un programa que pueda leer y editar archivos .xls (Microsoft Excel, Calc Office, etc.). Para cada anotación, las etapas a seguir son las siguientes:
 
-1. Lea de una en una las frases de la columna «CM»,
-2. Lea el contexto en la columna «Contexte» para hacerse una idea del entorno sintáctico del «CM»,
-3. Relea el «CM» e identifique la parte y el todo (si procede),
+1. Lea la frase de la columna «CM»,
+2. Lea la columna «Contexte» para hacerse una idea del contexto del «CM»,
+3. Relea el «CM» e identifique la parte y el todo (si procede). No es necesario realizar ninguna acción adicional en este paso. Simplemente identificar los elementos será útil para pasos posteriores,
 4. Vaya a la columna «relation_presente», seleccione la flecha y marque la anotación correspondiente a la relación en el CM,
 5. Vaya a la columna «sousrelation_presente», seleccione la flecha y marque la anotación correspondiente a la subrelación en el CM,
 
@@ -42,7 +61,7 @@ Las relaciones parte-todo se utilizan para expresar una relación entre dos tér
 | **Etiqueta** | **Definición** | **Ejemplo** | 
 | --- | --- | --- |
 | non | a) En los casos en los que el CM está presente en la superficie, pero no existe ningún vínculo conceptual entre los elementos relacionados; b) En los casos en los que el CM expresa otra relación. | _Los biólogos estructurales se afanan en_ **_agrupar_** _las proteínas._ (CTIULA, medicina); **_la formación de_** _una célula Hfr por la integración al factor F en el cromosoma de E. coli ._ (CTIULA, general) |
-| incertaine | Asigne la etiqueta «INCERTAINE» a todos los casos en los que no disponga de medios para realizar una anotación precisa o en los que la interpretación sea más delicada, debido a la falta de pistas lingüísticas o al desconocimiento en la materia. | _El hapteno_ **_une_** _las moléculas de anticuerpo en forma de Y_ (CTIULA, medicina) | 
+| incertaine | a) En los casos en los que no disponga de medios para realizar una anotación precisa; b) En los casos en los que la interpretación sea más delicada, debido a la falta de pistas lingüísticas o al desconocimiento en el área. | _El hapteno_ **_une_** _las moléculas de anticuerpo en forma de Y_ (CTIULA, medicina) | 
 | oui | Asigne la etiqueta «oui» a una frase en la que hay dos elementos en una relación parte-todo. | _Los rayos X_ **_son parte del_** _espectro de radiación electromagnética_ (CTIULA, medicina) |
 
 ## Descripción de la tarea de anotación de subrelación (sousrelation)
@@ -55,8 +74,8 @@ La anotación de subrelación se utiliza para indicar si la frase corresponde a 
 
 | **Etiqueta** | **Definición** | **Ejemplo** | 
 | --- | --- | --- |
-| NA | Asigne «NA» si su anotación de la relación fue «NO» o «INCERTAINE». En otras palabras, si no asignó «SÍ» en la anotación de la relación. | _la bomba_ **_estaba conectada_** _la pancarta_ (CTIULA, informática) |
-| incertaine | Asigne la etiqueta «INCERTAINE» a todos los casos en los que no disponga de medios para realizar una anotación precisa o en los que la interpretación sea más delicada, debido a la falta de pistas lingüísticas o al desconocimiento en la materia | _las células_ **_dispuestas en_** _masas mucilaginosas de forma arborescente_ (CTIULA, medicina). | 
+| NA | Asigne «NA» si su anotación de la relación fue «NO» o «INCERTAINE». En otras palabras, si no asignó «OUI» en la anotación de la relación. | _la bomba_ **_estaba conectada_** _la pancarta_ (CTIULA, informática) |
+| incertaine |  a) En los casos en los que no disponga de medios para realizar una anotación precisa; b) En los casos en los que la interpretación sea más delicada, debido a la falta de pistas lingüísticas o al desconocimiento en el área. | _las células_ **_dispuestas en_** _masas mucilaginosas de forma arborescente_ (CTIULA, medicina). | 
 | autre | Asigne la etiqueta «autre» si la frase no corresponde a la subrelación esperada (la que encontrará en la columna «sousrelation»), pero se ha identificado una relación parte-todo. En este caso, especifique esta relación en la última columna «autre_sousrelation». | 
 | oui | Asigne la etiqueta «oui» si la frase corresponde a la subrelación esperada y es la única posible. | **_división de_** _una hoja_ **_en_** _subhojas_ (CTIULA, informática) |
 | oui+ | Seleccione «oui+» si la frase corresponde a la subrelación esperada, pero también es posible interpretar otras subrelaciones de la lista. En este caso, especifique esta relación en la última columna, «autre_sousrelation». | [Expresión de partes locativas o temporales & descomposición de objetos] _los FS_ **_contienen_** _componentes bioactivos (polifenoles , fitoesteroles)_  (CTIULA, medecine) |
